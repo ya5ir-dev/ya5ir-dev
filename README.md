@@ -8,7 +8,7 @@ I study Information Technology at Alliance University in Bengaluru. I build AI a
 
 Disabling a compromised AWS key can stop an intruder. It can also take a service offline.
 
-I lead the Night Warden team and develop our incident response software for Indian startups using AWS. My work includes the incident API, automated investigation and report drafts. We're building the agent to disable compromised keys, trace which resources they accessed and prepare reports for a person to review.
+I lead the Night Warden team and develop our incident response software for Indian startups using AWS. My work includes the incident API, automated investigation and report drafts. We're building the agent to disable compromised keys, trace which resources they accessed and prepare reports for a person to review. [See the code](https://github.com/ya5ir-dev/night-warden).
 
 ![Night Warden dashboard showing a simulated incident with illustrative data](Night-Warden.png)
 
@@ -16,11 +16,12 @@ I lead the Night Warden team and develop our incident response software for Indi
 
 | Project | What it does |
 | --- | --- |
-| [SignerShield](SignerShield.png) | A Solidity guard for Safe multisig wallets on test networks. Routine transactions go through immediately. Any one owner can veto a high-risk transaction during the waiting period. |
+| [SignerShield](SignerShield.png) | A Solidity guard for Safe multisig wallets on test networks. Routine transactions go through immediately. Any one owner can veto a high-risk transaction during the waiting period. [Code](https://github.com/ya5ir-dev/signershield) |
 | [CHASE](CHASE.png) | A Windows assistant that runs a local model with llama.cpp. It discovers installed apps, asks before using tools and lets users undo file changes. |
 | [SplitSight](SplitSight.png) | A visual secret sharing demo. Two sheets of noise reveal a drawing when you overlay them. |
 | [AEGIS](AEGIS.png) | My specifications for a Windows workbench that replays recorded events against different detection rules to distinguish missed detections from missing logs. |
+| ReFound | A searchable library of failed startups. It covers what they built, why they failed and the opportunity left behind. [Code](https://github.com/ya5ir-dev/ReFound) |
 
-Select a project name to see its walkthrough or diagram.
+Select a linked project name to see its walkthrough or diagram.
 
 **Tools I use** · Python, AWS Lambda, React, Solidity, Foundry, Node.js and llama.cpp
