@@ -20,8 +20,8 @@ I lead the Night Warden team and develop our incident response software for Indi
 | [CHASE](CHASE.png) | A Windows assistant that runs a local model with llama.cpp. It discovers installed apps, asks before using tools and lets users undo file changes. |
 | [SplitSight](SplitSight.png) | A visual secret sharing demo. Two sheets of noise reveal a drawing when you overlay them. |
 | [AEGIS](AEGIS.png) | My specifications for a Windows workbench that replays recorded events against different detection rules to distinguish missed detections from missing logs. |
-| ReFound | A searchable library of failed startups. It covers what they built, why they failed and the opportunity left behind. [Code](https://github.com/ya5ir-dev/ReFound) |
+| [ReFound](ReFound.png) | A searchable library of 312 failed startups. It covers what they built, why they failed and the opportunity left behind. [Code](https://github.com/ya5ir-dev/ReFound) |
 
-Select a linked project name to see its walkthrough or diagram.
+Select a project name to see its walkthrough, diagram or screenshot.
 
-**Tools I use** · Python, AWS Lambda, React, Solidity, Foundry, Node.js and llama.cpp
+**Tools I use** · Python, TypeScript, React, Next.js, PostgreSQL, AWS Lambda, Solidity, Foundry and llama.cpp
