@@ -17,7 +17,7 @@ I lead the Night Warden team and develop our incident response software for Indi
 | Project | What it does |
 | --- | --- |
 | [SignerShield](SignerShield.png) | A Solidity guard for Safe multisig wallets on test networks. Routine transactions go through immediately. Any one owner can veto a high-risk transaction during the waiting period. [Code](https://github.com/ya5ir-dev/signershield) |
-| [CHASE](CHASE.png) | A Windows assistant that runs a local model with llama.cpp. It discovers installed apps, asks before using tools and lets users undo file changes. |
+| [CHASE](CHASE.png) | A voice assistant that runs on your own PC, based on Mark LV by FatihMakes. Say "Hey Chase" and it opens apps, manages files and reads the screen, and asks before risky steps. [Code](https://github.com/ya5ir-dev/CHASE) |
 | [SplitSight](SplitSight.png) | A visual secret sharing demo. Two sheets of noise reveal a drawing when you overlay them. |
 | [AEGIS](AEGIS.png) | My specifications for a Windows workbench that replays recorded events against different detection rules to distinguish missed detections from missing logs. |
 | [ReFound](ReFound.png) | A searchable library of 312 failed startups. It covers what they built, why they failed and the opportunity left behind. [Code](https://github.com/ya5ir-dev/ReFound) |
